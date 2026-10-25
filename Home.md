@@ -13,6 +13,8 @@ Nido manages local QEMU virtual machines through the CLI, terminal dashboard and
 
 ## Work with VMs
 
+- [AMD64 and ARM64 guest support under review](Guest-architectures)
+
 - [Provisioning, SSH, ports, templates and 9p sharing](https://github.com/Josepavese/nido/blob/main/docs/usage.md)
 - [Images, catalog refresh and blueprints](https://github.com/Josepavese/nido/blob/main/docs/images.md)
 - [Windows hosts and evaluation guests](https://github.com/Josepavese/nido/blob/main/docs/windows.md)
