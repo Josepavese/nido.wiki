@@ -18,6 +18,7 @@ Nido manages local QEMU virtual machines through the CLI, terminal dashboard and
 - [Windows hosts and evaluation guests](https://github.com/Josepavese/nido/blob/main/docs/windows.md)
 - [Reusable agent testing skill](https://github.com/Josepavese/nido/blob/main/docs/agent-skills.md)
 - [CLI JSON contract](https://github.com/Josepavese/nido/blob/main/docs/CLI_JSON_SPEC.md)
+- [Terminal dashboard and responsive preview](Terminal-dashboard)
 - [Terminal themes](https://github.com/Josepavese/nido/blob/main/docs/customization.md)
 
 ## Build and maintain
@@ -32,13 +33,13 @@ Nido manages local QEMU virtual machines through the CLI, terminal dashboard and
 
 Links above follow current `main`. For an installed release, select its tag in the repository file view and compare `nido help` or `nido mcp-help`. Use the actual catalog for available image versions, rather than a copied OS release list. VM creation, guest readiness and physical hardware qualification are separate claims. Preserve useful guest data before deleting a disposable VM.
 
-## Shared local events in v4.8.7
+## Room to Roost in v4.9.0
 
-[Release v4.8.7](https://github.com/Josepavese/nido/releases/tag/v4.8.7) ships
-synchronized terminal dashboards and opt-in MCP resource notifications with
-filters and mute. The [event catalog and delivery contract](https://github.com/Josepavese/nido/blob/v4.8.7/docs/events.md)
-own the behavior and qualification checkpoint.
+[Release v4.9.0](https://github.com/Josepavese/nido/releases/tag/v4.9.0) brings an
+adaptive TUI kit, compact dialogs and signed APT/DNF distribution. See the
+[terminal preview](Terminal-dashboard), [changelog](https://github.com/Josepavese/nido/blob/v4.9.0/CHANGELOG.md)
+and [installation guide](https://github.com/Josepavese/nido/blob/v4.9.0/installers/README.md).
 
 Update with `nido update`, then reopen TUI/MCP sessions to load the new binary.
-Existing VM data and processes are preserved. QMP monitor coverage begins at
-its next ordinary VM start; filesystem/process observation is immediate.
+VM data and processes are preserved. The [shared event contract](https://github.com/Josepavese/nido/blob/v4.9.0/docs/events.md)
+owns dashboard synchronization and opt-in MCP notifications.
